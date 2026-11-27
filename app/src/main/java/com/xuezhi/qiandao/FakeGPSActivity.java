@@ -1,5 +1,6 @@
 package com.xuezhi.qiandao;
 
+import android.annotation.SuppressLint;
 import android.app.AlertDialog;
 import android.app.AppOpsManager;
 import android.content.BroadcastReceiver;
@@ -334,6 +335,7 @@ public class FakeGPSActivity extends AppCompatActivity {
     }
 
     @Override
+    @SuppressLint("UnspecifiedRegisterReceiverFlag")
     protected void onResume() {
         super.onResume();
         preview.onResume();
