@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">学志签到</string>
+    <string name="cd_preview_map">预览地图，点击进入选点</string>
+    <string name="cd_search">搜索地名</string>
+    <string name="cd_close">关闭</string>
+    <string name="cd_delete">删除这个预设</string>
+    <string name="cd_back">返回</string>
+    <string name="cd_mylocation">定位到我当前的位置</string>
+    <string name="cd_empty">空</string>
+</resources>

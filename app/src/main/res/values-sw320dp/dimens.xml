@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="preview_height">150dp</dimen>
+    <dimen name="btn_height">46dp</dimen>
+    <dimen name="btn_height_big">50dp</dimen>
+    <dimen name="btn_icon">44dp</dimen>
+    <dimen name="page_pad">12dp</dimen>
+    <dimen name="card_pad">12dp</dimen>
+    <dimen name="text_title">19sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_small">11sp</dimen>
+    <dimen name="text_tiny">9sp</dimen>
+</resources>

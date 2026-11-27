@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E1116"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:clipToPadding="false"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_pad">
+
+        <!-- 状态行 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="32dp"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/dot"
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginEnd="8dp"
+                android:background="#5A6570" />
+
+            <TextView
+                android:id="@+id/tv_state"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="检查权限中…"
+                android:textColor="#7D8590"
+                android:textSize="@dimen/text_body" />
+
+            <TextView
+                android:id="@+id/tv_active_tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#3DDC97"
+                android:textSize="@dimen/text_small"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 预览地图 -->
+        <FrameLayout
+            android:id="@+id/preview_box"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/preview_height"
+            android:layout_marginTop="12dp"
+            android:background="#151B23"
+            android:clickable="true"
+            android:focusable="true">
+
+            <org.osmdroid.views.MapView
+                android:id="@+id/preview_map"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_preview_map" />
+        </FrameLayout>
+
+        <!-- 当前点 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#151B23"
+            android:orientation="vertical"
+            android:padding="@dimen/card_pad">
+
+            <TextView
+                android:id="@+id/tv_place_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="未选位置"
+                android:textColor="#E6EDF3"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_coord"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:lineSpacingExtra="2dp"
+                android:text="—"
+                android:textColor="#5A6570"
+                android:textSize="@dimen/text_small" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_pick"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/btn_height"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="#222C38"
+                    android:text="地图选点"
+                    android:textColor="#C9D1D9"
+                    android:textSize="@dimen/text_body"
+                    android:minHeight="48dp" />
+
+                <Button
+                    android:id="@+id/btn_presets"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/btn_height"
+                    android:layout_weight="1"
+                    android:backgroundTint="#222C38"
+                    android:text="预设"
+                    android:textColor="#3DDC97"
+                    android:textSize="@dimen/text_body"
+                    android:minHeight="48dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 开关 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_on"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/btn_height_big"
+                android:layout_weight="1.5"
+                android:backgroundTint="#3DDC97"
+                android:text="开启模拟"
+                android:textColor="#0E1116"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold"
+                android:minHeight="48dp" />
+
+            <Button
+                android:id="@+id/btn_off"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/btn_height_big"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="#3D2226"
+                android:text="停止"
+                android:textColor="#FF7B72"
+                android:textSize="@dimen/text_body"
+                android:minHeight="48dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:lineSpacingExtra="3dp"
+            android:text="只在你点「开启模拟」时生效，点「停止」立刻恢复真实定位。"
+            android:textColor="#5A6570"
+            android:textSize="@dimen/text_small" />
+    </LinearLayout>
+</ScrollView>
