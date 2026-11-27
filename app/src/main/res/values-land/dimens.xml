@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 横屏高度紧张，预览压低 -->
+    <dimen name="preview_height">170dp</dimen>
+    <dimen name="btn_height">48dp</dimen>
+    <dimen name="btn_height_big">52dp</dimen>
+    <dimen name="page_pad">20dp</dimen>
+    <dimen name="card_pad">14dp</dimen>
+</resources>

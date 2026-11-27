@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FakeGPS" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#3DDC97</item>
+        <item name="colorPrimaryDark">#0E1116</item>
+        <item name="colorAccent">#3DDC97</item>
+        <item name="android:statusBarColor">#0E1116</item>
+        <item name="android:navigationBarColor">#0E1116</item>
+        <item name="android:windowBackground">#0E1116</item>
+        <item name="android:textColorPrimary">#E6EDF3</item>
+        <item name="android:textColorSecondary">#7D8590</item>
+        <item name="alertDialogTheme">@style/DarkAlertDialog</item>
+        <item name="materialAlertDialogTheme">@style/DarkAlertDialog</item>
+    </style>
+
+    <style name="DarkAlertDialog" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="colorSurface">#151B23</item>
+        <item name="colorOnSurface">#E6EDF3</item>
+        <item name="colorPrimary">#3DDC97</item>
+        <item name="colorAccent">#3DDC97</item>
+        <item name="android:textColorPrimary">#E6EDF3</item>
+        <item name="android:textColorSecondary">#7D8590</item>
+        <item name="android:background">#151B23</item>
+        <item name="android:windowBackground">#151B23</item>
+    </style>
+</resources>
